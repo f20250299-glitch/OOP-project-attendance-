@@ -1,0 +1,6 @@
+"id","code","name","credits","teacherId","active"
+"course-1","CS201","Data Structures","3","user-teacher-1","true"
+"course-2","CS213","Object Oriented Programming","3","user-teacher-2","true"
+"course-3","CS221","Database Systems","3","user-teacher-3","true"
+"course-4","CS231","Operating Systems","4","user-teacher-1","true"
+"course-5","CS241","Computer Networks","4","user-teacher-2","true"

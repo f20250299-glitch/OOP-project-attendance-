@@ -1,0 +1,4 @@
+2026-11-26T17:19:41.659617700Z WARN Default demo accounts are active (admin/admin123, teacher1/teacher123, student1/student123). Change these passwords before production use.
+2026-11-26T17:23:49.454464800Z INFO Started session session-dd46c31b-7b22-46be-961e-0b0591d582c2 for course course-1
+2026-11-26T18:05:13.695332300Z INFO Started session session-0a7bad27-b9f4-4923-bd3a-c85726d2e53e for course course-1
+2026-11-26T18:05:20.850024300Z INFO Started session session-686d167a-030e-452a-8141-49b19fdb5067 for course course-1

@@ -1,0 +1,7 @@
+com\university\attendance\service\LockRuleTest.class
+com\university\attendance\service\CalculatorServiceTest.class
+com\university\attendance\repository\CsvRoundTripTest.class
+com\university\attendance\repository\DataStoreUpdateTest.class
+com\university\attendance\service\AdminServiceTest$Fixture.class
+com\university\attendance\service\DuplicateAttendanceTest.class
+com\university\attendance\service\AdminServiceTest.class

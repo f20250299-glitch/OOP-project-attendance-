@@ -1,0 +1,5 @@
+"key","value"
+"thresholdPercent","75"
+"lockDays","14"
+"lateCounts","true"
+"excusedCounts","true"
